@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UniRide - Find a Match</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>UniRide</h1>
+    <p>Campus Carpool & Commute Matcher</p>
+
+    <nav>
+        <a href="../index.html">Home</a>
+        <a href="matches.html">Ride Matches</a>
+        <a href="find-match.html">Find a Match</a>
+        <a href="about.html">About</a>
+    </nav>
+</header>
+
+<main class="container">
+
+    <h2>Find a Sample Match</h2>
+
+    <p>
+        Select your sample commute preferences
+        to search the demonstration records.
+    </p>
+
+    <form id="matchForm">
+
+        <label for="zone">Starting Zone:</label>
+
+        <select id="zone" required>
+            <option value="">Select Starting Zone</option>
+            <option value="North Zone">North Zone</option>
+            <option value="East Zone">East Zone</option>
+            <option value="West Zone">West Zone</option>
+        </select>
+
+        <label for="destination">Destination:</label>
+
+        <select id="destination" required>
+            <option value="">Select Destination</option>
+            <option value="Main Campus">Main Campus</option>
+        </select>
+
+        <label for="time">Preferred Time:</label>
+
+        <select id="time" required>
+            <option value="">Select Time</option>
+            <option value="8:00 AM">8:00 AM</option>
+            <option value="9:00 AM">9:00 AM</option>
+            <option value="10:00 AM">10:00 AM</option>
+        </select>
+
+        <button type="submit">Search Matches</button>
+
+    </form>
+
+    <div id="results"></div>
+
+    <p class="notice">
+        Fictional academic demonstration only.
+    </p>
+
+</main>
+
+<script src="../js/script.js"></script>
+
+</body>
+</html>
